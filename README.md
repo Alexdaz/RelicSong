@@ -1,5 +1,7 @@
 # Relic Song
 
+![License](https://img.shields.io/badge/License-MIT-orange)
+
 Show the lyrics of the song currently playing on Spotify, right in your terminal.
 
 Relic Song watches Spotify and, whenever the song changes, clears the screen and prints the new lyrics. It was born on Linux and also runs on macOS.
